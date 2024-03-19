@@ -1,9 +1,9 @@
 import dynamic from "next/dynamic";
 
-const MainScreen = dynamic(() => import("../../components/main-connection"), {
+const ClientPageBody = dynamic(() => import("./page-client"), {
   ssr: false,
 });
 
 export default function SessionPage() {
-  return <MainScreen />;
+  return <ClientPageBody />;
 }
