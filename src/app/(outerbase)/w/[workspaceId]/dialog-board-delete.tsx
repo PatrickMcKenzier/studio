@@ -61,11 +61,12 @@ export const deleteBoardDialog = createDialog<{
 
       <DialogFooter>
         <Button
+          variant={"destructive"}
           disabled={loading || boardName !== name}
           onClick={deleteClicked}
         >
-          {loading && <LucideLoader className="mr-2 h-4 w-4 animate-spin" />}
-          Delete
+          {loading && <LucideLoader className="mr-2 h-4 w-4 animate-spin" />}I
+          understand, delete this board
         </Button>
         <Button variant={"secondary"} onClick={() => close(undefined)}>
           Cancel
