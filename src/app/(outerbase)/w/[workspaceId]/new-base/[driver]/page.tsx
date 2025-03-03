@@ -89,7 +89,12 @@ export default function WorkspaceNewBasePage() {
     <>
       <div className="container">
         <div className="my-8 flex">
-          <Button variant="secondary" size="lg" href="/local" as="link">
+          <Button
+            variant="secondary"
+            size="lg"
+            href={`/w/${workspaceId}`}
+            as="link"
+          >
             <ArrowLeft />
             Back
           </Button>
